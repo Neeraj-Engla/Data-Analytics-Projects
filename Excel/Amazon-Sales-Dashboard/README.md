@@ -96,7 +96,7 @@ Analyzes sales distribution across customers and locations:
 Click on any dashboard preview to open the full-size image.
 
 👤 Sales People Dashboard
-<p align="center"> <a href="./images/sales-people-dashboard.png"> <img src="./images/sales-people-dashboard.png" alt="Sales People Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/sales-people-dashboard.png">🔍 View Full Dashboard</a> </p>
+<p align="center"> <a href="images/KPI_Dashboard.png"> <img src="./images/sales-people-dashboard.png" alt="Sales People Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/sales-people-dashboard.png">🔍 View Full Dashboard</a> </p>
 📈 Sales Dashboard
 <p align="center"> <a href="./images/sales-dashboard.png"> <img src="./images/sales-dashboard.png" alt="Sales Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/sales-dashboard.png">🔍 View Full Dashboard</a> </p>
 🌎 Distribution Dashboard

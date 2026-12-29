@@ -76,16 +76,19 @@
 
 ---
 
+
 ## 🤝 Connect With Me
 
 <p>
   <a href="https://github.com/Neeraj-Engla">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github" />
   </a>
-  <a href="www.linkedin.com/in/neeraj-engla-b44b9641">
+
+  <a href="https://www.linkedin.com/in/neeraj-engla-b44b96417/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
   </a>
 </p>
+
 
 ---
 

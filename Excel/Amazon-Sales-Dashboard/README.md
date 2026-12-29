@@ -243,7 +243,7 @@ Data Visualization
 🚀 Project Highlights
 <p align="center"> <img src="https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"> <img src="https://img.shields.io/badge/Dashboard-Interactive-blue?style=for-the-badge"> <img src="https://img.shields.io/badge/Analysis-Sales%20%26%20Profitability-orange?style=for-the-badge"> <img src="https://img.shields.io/badge/Visualization-Pivot%20Charts-purple?style=for-the-badge"> </p>
 📥 Excel Dashboard
-<p align="center"> <a href="./Amazon_Sales_Dashboard.xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge"> </a> </p> <p align="center"> Click the button above to open or download the Excel dashboard. </p>
+<p align="center"> <a href="./Amazon Sales .xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge"> </a> </p> <p align="center"> Click the button above to open or download the Excel dashboard. </p>
 📌 Conclusion
 
 The Amazon Sales Dashboard demonstrates how Microsoft Excel can be used to transform raw sales data into an interactive business reporting solution.

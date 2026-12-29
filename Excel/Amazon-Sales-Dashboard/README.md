@@ -1,5 +1,6 @@
 📦 Amazon Sales Dashboard — Excel
-<p align="center"> <img src="images/sales-dashboard.png" alt="Amazon Sales Dashboard" width="900"> </p> <p align="center"> <b>Interactive Excel Dashboard for Sales, Profitability & Customer Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p>
+<p align="center"> <img src="images
+/Sales_Dashboard.png" alt="Amazon Sales Dashboard" width="900"> </p> <p align="center"> <b>Interactive Excel Dashboard for Sales, Profitability & Customer Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p>
 📌 Project Overview
 
 The Amazon Sales Dashboard is an interactive Excel-based analytics project designed to analyze sales performance, profitability, shipping activity, customer segments, and geographic distribution.

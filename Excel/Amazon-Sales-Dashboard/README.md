@@ -100,7 +100,7 @@ Click on any dashboard preview to open the full-size image.
 📈 Sales Dashboard
 <p align="center"> <a href="./images/Sales_Dashboard.png"> <img src="./images/Sales_Dashboard.png" alt="Sales Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/Sales_Dashboard.png">🔍 View Full Dashboard</a> </p>
 🌎 Distribution Dashboard
-<p align="center"> <a href="./images/distribution-dashboard.png"> <img src="./images/distribution-dashboard.png" alt="Distribution Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/distribution-dashboard.png">🔍 View Full Dashboard</a> </p>
+<p align="center"> <a href="./images/Distribution_Dashboard.png"> <img src="./images/Distribution_Dashboard.png" alt="Distribution Dashboard" width="850"> </a> </p> <p align="center"> <a href="./images/Distribution_Dashboard.png">🔍 View Full Dashboard</a> </p>
 📊 Dashboard Components
 👤 Sales Performance
 

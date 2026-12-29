@@ -13,13 +13,16 @@
 
 ## 👨‍💻 About Me
 
-- 📊 Aspiring Data Analyst passionate about working with data.
-- 🎓 Pursuing a Certificate Course in Data Analytics from IOTA Academy.
-- 💡 Interested in Data Analysis, Data Visualization and Business Intelligence.
-- 🌱 Continuously learning new tools and technologies.
-- 🎯 Goal: To become a professional Data Analyst.
+Hi, I'm **Niraj Engla**, a Data Analytics enthusiast passionate about exploring data, solving business problems, and transforming raw information into meaningful insights.
 
----
+I enjoy working with data to identify trends, analyze business performance, build interactive dashboards, and support data-driven decision-making.
+
+I am continuously learning and improving my technical skills in **Python, SQL, Microsoft Excel, Power BI, and Business Intelligence** through practical projects and real-world business case studies.
+
+### 🎯 Career Objective
+
+To build a career in Data Analytics where I can apply my analytical, technical, and problem-solving skills to extract meaningful insights from data and contribute to business growth through data-driven decisions.
+
 
 ## 🛠️ Skills & Technologies
 
@@ -53,6 +56,35 @@
 </p>
 
 ---
+## 📂 Portfolio Overview
+
+This repository is organized into four major technology sections:
+
+| # | Category | Projects | Main Focus |
+|---|---|---:|---|
+| 01 | Microsoft Excel | 3 | Data Analysis & Interactive Dashboards |
+| 02 | MySQL | 3 | SQL Querying & Database Analytics |
+| 03 | Power BI | 3 | Business Intelligence & Data Visualization |
+| 04 | Python | 2 | Data Processing & Business Problem Solving |
+| | **Total** | **11** | **Data Analytics Projects** |
+
+# 📊 01. Microsoft Excel Projects
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-Data%20Analytics-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+  <img src="https://img.shields.io/badge/Pivot%20Tables-Data%20Analysis-4472C4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Interactive%20Dashboards-Business%20Intelligence-5B5B5B?style=for-the-badge">
+</p>
+
+The Excel section contains interactive dashboards and data analytics projects developed to analyze business performance, customer behavior, sales trends, and operational metrics.
+
+### 📁 Projects
+
+| # | Project | Domain | Key Focus |
+|---|---|---|---|
+| 01 | [Amazon Sales Dashboard](./Excel/Amazon-Sales-Dashboard/) | E-commerce | Sales, Profit & Shipping Analysis |
+| 02 | [Honda Bike Sales Dashboard](./Excel/Honda-Bike-Sales-Dashboard/) | Retail | Customer Demographics & Purchase Behavior |
+| 03 | [Netflix Subscription Dashboard](./Excel/Netflix-Subscription-Dashboard/) | Entertainment | Subscription & Cancellation Analysis |
 
 ## 📂 My Projects
 

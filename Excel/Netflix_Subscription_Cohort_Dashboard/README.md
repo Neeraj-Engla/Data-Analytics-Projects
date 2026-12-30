@@ -1,5 +1,5 @@
 🎬 Netflix Subscription Dashboard — Excel
-<p align="center"> <img src="images/Netflix_Subscription_Dashboard.png" alt="Netflix Subscription Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Subscription, Payment & Cancellation Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p> <p align="center"> <a href="./Netflix_Subscription_Dashboard.xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Open Excel Dashboard"> </a> </p>
+<p align="center"> <img src="images/Netflix_Subscription_Dashboard.png" alt="Netflix Subscription Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Subscription, Payment & Cancellation Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p> <p align="center"> <a href="./Netflix Subscription Data.xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Open Excel Dashboard"> </a> </p>
 
 📌 Project Overview
 
@@ -325,7 +325,7 @@ Use the dashboard to explore subscription and cancellation patterns.
 
 📂 Project Structure
 
-- 📊 [**Netflix Subscription Dashboard**](./Netflix_Subscription_Dashboard.xlsx)
+- 📊 [**Netflix Subscription Dashboard**](./Netflix Subscription Data.xlsx)
   - Main Excel workbook containing the interactive dashboard, Pivot Tables, Pivot Charts, formulas, and analysis.
 
 - 📁 [**Images**](./images/)
@@ -453,7 +453,7 @@ Designing clean and user-friendly visual reports
 Presenting business data through meaningful visualizations
 
 📥 Download Dashboard
-<p align="center"> <a href="./Netflix_Subscription_Dashboard.xlsx"> <img src="https://img.shields.io/badge/📊%20Download%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download Excel Dashboard"> </a> </p>
+<p align="center"> <a href="./Netflix Subscription Data.xlsx"> <img src="https://img.shields.io/badge/📊%20Download%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download Excel Dashboard"> </a> </p>
 
 📌 Conclusion
 

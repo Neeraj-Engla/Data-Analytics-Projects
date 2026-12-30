@@ -84,7 +84,7 @@ The Excel section contains interactive dashboards and data analytics projects de
 |---|---|---|---|
 | 01 | [Amazon Sales Dashboard](./Excel/Amazon-Sales-Dashboard/) | E-commerce | Sales, Profit & Shipping Analysis |
 | 02 | [Honda Bike Sales Dashboard](./Excel/Honda-Bike-Sales-Dashboard/) | Retail | Customer Demographics & Purchase Behavior |
-| 03 | [Netflix Subscription Dashboard](./Excel/Netflix-Subscription-Dashboard/) | Entertainment | Subscription & Cancellation Analysis |
+| 03 | [Netflix Subscription Dashboard](./Excel/Netflix_Subscription_Cohort_Dashboard/) | Entertainment | Subscription & Cancellation Analysis |
 
 ## 📂 My Projects
 

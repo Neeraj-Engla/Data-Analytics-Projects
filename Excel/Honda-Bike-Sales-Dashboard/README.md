@@ -1,5 +1,5 @@
 🏍️ Honda Bike Sales Dashboard — Excel
-<p align="center"> <img src="images/Honda-Sales-Dashboard.png" alt="Honda Bike Sales Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Customer Demographics & Bike Purchase Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp;•&nbsp; 📈 Data Visualization &nbsp;•&nbsp; 🎛️ Interactive Dashboard &nbsp;•&nbsp; 📗 Microsoft Excel </p>
+<p align="center"> <img src="images/Honda Bike Sales Dashboard.png" alt="Honda Bike Sales Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Customer Demographics & Bike Purchase Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp;•&nbsp; 📈 Data Visualization &nbsp;•&nbsp; 🎛️ Interactive Dashboard &nbsp;•&nbsp; 📗 Microsoft Excel </p>
 
 📌 Project Overview
 
@@ -224,7 +224,7 @@ Used to transform customer data into clear and interactive business insights.
   - Main Excel workbook containing the interactive dashboard, Pivot Tables, Pivot Charts, and analysis.
 
 - 📁 [**Images**](./Images/)
-  - 🖼️ [**Dashboard Preview**](./images/Honda-Sales-Dashboard.png)
+  - 🖼️ [**Dashboard Preview**](./images/Honda Bike Sales Dashboard.png)
 
 - 📄 [**README.md**](./README.md)
   - Project documentation and dashboard overview.

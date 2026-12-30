@@ -86,29 +86,123 @@ The Excel section contains interactive dashboards and data analytics projects de
 | 02 | [Honda Bike Sales Dashboard](./Excel/Honda-Bike-Sales-Dashboard/) | Retail | Customer Demographics & Purchase Behavior |
 | 03 | [Netflix Subscription Dashboard](./Excel/Netflix_Subscription_Cohort_Dashboard/) | Entertainment | Subscription & Cancellation Analysis |
 
-## 📂 My Projects
+### 🔍 Project Highlights
 
-| Project | Technology |
-|---|---|
-| Honda Bike Sales Dashboard | Excel |
-| Netflix Data Analysis | SQL |
-| Business Intelligence Dashboard | Power BI |
-| Customer Churn Analysis | Python |
-| Sales Analysis | Excel, SQL, Power BI |
+**1. Amazon Sales Dashboard**
+- Total Sales and Sales Target Analysis
+- Salesperson Performance
+- Product Category-wise Sales and Profit
+- Shipping Mode Analysis
+- Customer and Geographical Analysis
+- Sales Achievement and Missed Target %
+
+**2. Honda Bike Sales Dashboard**
+- Customer Demographics Analysis
+- Age Group-wise Bike Purchases
+- Gender-wise Income Analysis
+- Occupation and Education Analysis
+- Commute Distance Analysis
+- Purchase Behavior Analysis
+
+**3. Netflix Subscription Dashboard**
+- Total and New Subscription Analysis
+- Paid vs. Unpaid Subscriptions
+- Subscription Cancellation Analysis
+- Weekday-wise Subscription Trends
+- Monthly and Year-wise Analysis
+
+### 🛠️ Excel Skills
+
+- Data Cleaning and Preparation
+- Data Validation
+- Excel Formulas and Functions
+- Pivot Tables and Pivot Charts
+- Slicers and Interactive Filters
+- KPI Cards
+- Conditional Formatting
+- Dashboard Development
+- Business Reporting
+
+<p align="right">
+  <a href="./Excel/"><strong>Explore All Excel Projects →</strong></a>
+</p>
 
 ---
 
-## 📚 Currently Learning
-
-- Advanced SQL & Window Functions
-- Python for Data Analysis
-- Power BI & DAX
-- Advanced Excel
-- Business Intelligence
-
 ---
 
+# 🐬 02. MySQL Data Analytics Projects
 
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-Database%20Analytics-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-Data%20Analysis-CC2927?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Advanced%20SQL-Queries-6A5ACD?style=for-the-badge">
+</p>
+
+The MySQL section contains SQL-based projects focused on relational database management, data exploration, business analysis, KPI calculations, and solving real-world analytical questions.
+
+### 📁 Projects
+
+| # | Project | Domain | Key Focus |
+|---|---|---|---|
+| 01 | [Bank Loan MySQL Data Analytics](./MySQL/bank-loan-mysql-data-analytics/) | Finance | Loan & Financial Analysis |
+| 02 | [Netflix MySQL Data Analytics](./MySQL/netflix-mysql-data-analytics/) | Entertainment | Movies & TV Shows Analysis |
+| 03 | [Zomato MySQL Data Analytics](./MySQL/zomato-mysql-data-analytics/) | Food & Delivery | Restaurant & Order Analysis |
+
+### 🔍 Project Highlights
+
+**1. Bank Loan Data Analytics**
+- Total Loan Applications
+- Funded Amount and Amount Received
+- Good Loan vs. Bad Loan Analysis
+- Loan Status Analysis
+- Interest Rate and DTI Analysis
+- State-wise and Purpose-wise Analysis
+- Month-over-Month Trends
+
+**2. Netflix Data Analytics**
+- Movies and TV Shows Analysis
+- Content Distribution
+- Genre and Category Analysis
+- Country-wise Content Analysis
+- Release Year Analysis
+- Ratings Analysis
+- Director and Cast Analysis
+
+**3. Zomato Data Analytics**
+- Top Customers by Number of Orders
+- Highest Rated Restaurants
+- Revenue by Food Item
+- Restaurant Revenue Analysis
+- Popular Food Items
+- Employee Rating Analysis
+- Monthly and Weekend Order Analysis
+- Delivery Time Analysis
+- Payment Analysis
+
+### 🛠️ MySQL & SQL Skills
+
+- Database Creation and Management
+- Table Creation and Data Insertion
+- Primary Keys and Foreign Keys
+- SELECT, WHERE, ORDER BY
+- GROUP BY and HAVING
+- Aggregate Functions
+- INNER JOIN, LEFT JOIN, RIGHT JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+- CASE Expressions
+- Window Functions
+- RANK() and DENSE_RANK()
+- LAG() and OVER()
+- Date and Time Functions
+- Business KPI Analysis
+
+<p align="right">
+  <a href="./MySQL/"><strong>Explore All MySQL Projects →</strong></a>
+</p>
+
+---
 ## 🤝 Connect With Me
 
 <p>

@@ -1,5 +1,5 @@
 🎬 Netflix Subscription Dashboard — Excel
-<p align="center"> <img src="images/netflix-subscription-dashboard.png" alt="Netflix Subscription Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Subscription, Payment & Cancellation Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p> <p align="center"> <a href="./Netflix_Subscription_Dashboard.xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Open Excel Dashboard"> </a> </p>
+<p align="center"> <img src="images/Netflix_Subscription_Dashboard.png" alt="Netflix Subscription Dashboard" width="950"> </p> <p align="center"> <b>Interactive Excel Dashboard for Subscription, Payment & Cancellation Analysis</b> </p> <p align="center"> 📊 Data Analysis &nbsp; • &nbsp; 📈 Data Visualization &nbsp; • &nbsp; 🎛️ Interactive Dashboard &nbsp; • &nbsp; 📗 Microsoft Excel </p> <p align="center"> <a href="./Netflix_Subscription_Dashboard.xlsx"> <img src="https://img.shields.io/badge/📊%20Open%20Excel%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Open Excel Dashboard"> </a> </p>
 
 📌 Project Overview
 
@@ -330,7 +330,7 @@ Use the dashboard to explore subscription and cancellation patterns.
 
 - 📁 [**Images**](./images/)
   - Contains dashboard preview images.
-  - 🖼️ [**Netflix Dashboard Preview**](./images/netflix-subscription-dashboard.png)
+  - 🖼️ [**Netflix Dashboard Preview**](./images/Netflix_Subscription_Dashboard.png)
 
 - 📄 [**README.md**](./README.md)
   - Project documentation and dashboard overview.
@@ -339,9 +339,9 @@ Use the dashboard to explore subscription and cancellation patterns.
 🖼️ Dashboard Preview
 
 <p align="center">
-  <a href="./images/netflix-subscription-dashboard.png">
+  <a href="./images/Netflix_Subscription_Dashboard.png">
     <img 
-      src="./images/netflix-subscription-dashboard.png" 
+      src="./images/Netflix_Subscription_Dashboard.png" 
       alt="Netflix Subscription Dashboard" 
       width="950"
     >
@@ -349,7 +349,7 @@ Use the dashboard to explore subscription and cancellation patterns.
 </p>
 
 <p align="center">
-  <a href="./images/netflix-subscription-dashboard.png">
+  <a href="./images/Netflix_Subscription_Dashboard.png">
     🔍 <b>View Full Dashboard</b>
   </a>
 </p>

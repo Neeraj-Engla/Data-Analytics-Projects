@@ -42,7 +42,7 @@ Each project contains an Excel `.xlsx` workbook, dashboard screenshots, and a de
 
 | # | Project | Excel Workbook | Dashboard Preview |
 |---|---------|----------------|--------------------|
-| 1 | **Amazon Sales Dashboard** | [📊 Excel File](./Amazon-Sales-Dashboard/Amazon Sales.xlsx) | [🖼️ Images](./Amazon-Sales-Dashboard/images/) |
+| 1 | **Amazon Sales Dashboard** | [📊 Excel File](./Amazon-Sales-Dashboard/Amazon Sales .xlsx) | [🖼️ Images](./Amazon-Sales-Dashboard/images/) |
 | 2 | **Honda Bike Sales Dashboard** | [📊 Excel File](./Honda-Bike-Sales-Dashboard/Honda Bike Sales Dashboard.xlsx) | [🖼️ Images](./Honda-Bike-Sales-Dashboard/Images/) |
 | 3 | **Netflix Subscription Dashboard** | [📊 Excel File](./Netflix_Subscription_Cohort_Dashboard/Netflix Subscription Data.xlsx) | [🖼️ Images](./Netflix-Subscription-Dashboard/images/) |
 

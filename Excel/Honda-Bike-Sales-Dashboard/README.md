@@ -223,7 +223,7 @@ Used to transform customer data into clear and interactive business insights.
 - 📊 [**Honda Bike Sales Dashboard.xlsx**](./Honda Bike Sales Dashboard .xlsx)
   - Main Excel workbook containing the interactive dashboard, Pivot Tables, Pivot Charts, and analysis.
 
-- 📁 [**Images**](./Images/)
+- 📁 [**Images**](./images/)
   - 🖼️ [**Dashboard Preview**](./images/Honda Bike Sales Dashboard.png)
 
 - 📄 [**README.md**](./README.md)
